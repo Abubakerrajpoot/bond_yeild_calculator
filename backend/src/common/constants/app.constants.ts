@@ -1,0 +1,17 @@
+export const MAX_YTM_ITERATIONS = 1000;
+export const CONVERGENCE_THRESHOLD = 1e-10;
+export const SESSION_TTL_DAYS = 30;
+export const SESSION_HEADER = 'x-session-id';
+export const MAX_FACE_VALUE = 10_000_000;
+export const MIN_FACE_VALUE = 1;
+export const MAX_COUPON_RATE = 100;
+export const MIN_COUPON_RATE = 0;
+export const MAX_YEARS_TO_MATURITY = 100;
+export const MIN_YEARS_TO_MATURITY = 0.1;
+export const DEFAULT_PAGE = 1;
+export const DEFAULT_PAGE_SIZE = 10;
+export const MAX_PAGE_SIZE = 100;
+export const CRON_CLEANUP_SCHEDULE = '0 0 * * *';
+export const MONTHS_PER_YEAR = 12;
+export const MS_PER_DAY = 86_400_000;
+export const PERCENTAGE_DIVISOR = 100;
